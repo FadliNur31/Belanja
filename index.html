@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5b6ee1" />
+  <title>Daftar Belanja</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛒</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="kepala">
+      <h1>🛒 Daftar Belanja</h1>
+      <p class="sub">Centang barang yang sudah dibeli.</p>
+      <p class="status" id="status"></p>
+    </header>
+
+    <section class="kartu progres" id="progres" hidden aria-live="polite">
+      <div class="baris">
+        <span id="hitung">0 dari 0 barang sudah dibeli</span>
+        <span id="persen">0%</span>
+      </div>
+      <div class="bar"><div id="bar-isi"></div></div>
+    </section>
+
+    <nav class="chips" id="filter" aria-label="Filter kategori" hidden></nav>
+
+    <section id="daftar" aria-label="Daftar barang"></section>
+
+    <p class="kosong" id="kosong" hidden>
+      <span class="kosong-ikon">🎒</span>
+      Belum ada barang.
+    </p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
